@@ -1,0 +1,1028 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新兽人类2_新兽人类2角色档案_新兽人类2剧情解析</title>
+<meta name="description" content="新兽人类2官方资讯站：收录角色档案、世界观解析、剧情看点与影像图集，呈现新兽人类2的主题表达、幕后创作与观众讨论，带来完整深度内容。">
+<meta name="keywords" content="新兽人类2,角色档案,剧情解析">
+<meta name="theme-color" content="#1c2333">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1c2333;
+  --ink-soft:#3b4358;
+  --muted:#6b7488;
+  --line:#e3e6ef;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --brand:#3d5afe;
+  --brand-deep:#2a3fbf;
+  --accent:#00b3a4;
+  --accent-soft:#e2f7f4;
+  --warn:#f2751f;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(28,35,51,.08);
+  --shadow-lg:0 16px 40px rgba(28,35,51,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;height:66px}
+.logo{
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-links{display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  color:var(--ink-soft);font-size:.94rem;padding:.45rem .7rem;border-radius:8px;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 3px rgba(61,90,254,.25)}
+.menu-toggle{
+  display:none;margin-left:auto;background:var(--ink);color:#fff;border:0;
+  border-radius:9px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:3px solid var(--brand)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 82% 12%,rgba(61,90,254,.18),transparent 52%),
+    radial-gradient(circle at 12% 88%,rgba(0,179,164,.16),transparent 50%),
+    linear-gradient(160deg,#1c2333,#2b3550 62%,#243050);
+  color:#eef1f8;
+  padding:4.2rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  color:#9fb6ff;border:1px solid rgba(159,182,255,.4);
+  padding:.25rem .7rem;border-radius:99px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3rem);color:#fff;margin-bottom:.5rem}
+.hero h1 span{background:linear-gradient(135deg,#8fa6ff,#4de0cf);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#c8d0e4;max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:10px;
+  padding:.7rem 1.25rem;font-weight:600;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:focus-visible{outline:3px solid #8fa6ff;outline-offset:2px}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#5470ff;transform:translateY(-2px);box-shadow:0 10px 24px rgba(61,90,254,.35)}
+.btn-ghost{background:transparent;color:#dfe6ff;border-color:rgba(223,230,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:18px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:-16px;left:-14px;background:#fff;color:var(--ink);
+  padding:.65rem 1rem;border-radius:12px;box-shadow:var(--shadow);font-size:.82rem;font-weight:600;
+}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#a9b4cd}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .eyebrow{
+  font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:700;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin-top:.35rem}
+.section-head p{color:var(--muted);margin-bottom:0}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:start}
+.about-panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.about-panel h3{font-size:1.08rem;color:var(--brand-deep)}
+.about-facts{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.about-facts li{display:flex;gap:.7rem;font-size:.93rem;color:var(--ink-soft);border-bottom:1px dashed var(--line);padding-bottom:.6rem}
+.about-facts li:last-child{border-bottom:0;padding-bottom:0}
+.about-facts b{color:var(--ink);min-width:5.5em}
+
+/* Card grids */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c9d3ef}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1.04rem;margin:0}
+.card-body .tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.06em;
+  color:var(--brand-deep);background:#eef1ff;padding:.18rem .55rem;border-radius:99px;
+}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0}
+.card-actions{margin-top:auto;display:flex;gap:.6rem;padding-top:.8rem;flex-wrap:wrap}
+
+/* Buttons small */
+.btn-sm{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:9px;padding:.42rem .8rem;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.btn-sm:hover{border-color:var(--brand);color:var(--brand-deep);background:#f2f4ff}
+.btn-sm:focus-visible{outline:3px solid rgba(61,90,254,.28);outline-offset:1px}
+.btn-sm.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.btn-sm.active-fav{background:var(--warn);color:#fff;border-color:var(--warn)}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.5rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.8rem .9rem;
+  box-shadow:var(--shadow);
+}
+.filter-bar input[type=search]{
+  flex:1 1 220px;min-width:0;border:1px solid var(--line);border-radius:9px;
+  padding:.55rem .8rem;font-size:.92rem;color:var(--ink);background:#fbfcff;
+}
+.filter-bar input[type=search]:focus{outline:3px solid rgba(61,90,254,.22);border-color:var(--brand)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:99px;
+  padding:.35rem .85rem;font-size:.83rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.empty-tip{color:var(--muted);font-size:.9rem;padding:.6rem .2rem;display:none}
+
+/* Timeline */
+.timeline{position:relative;margin:0;padding-left:1.4rem;border-left:2px solid #d9e0f5}
+.timeline-item{position:relative;padding:0 0 1.6rem 1.2rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.95rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline-item h3{font-size:1.02rem;margin-bottom:.25rem}
+.timeline-item .date{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+.timeline-item p{font-size:.92rem;color:var(--muted);margin-bottom:0}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:880px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.97rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:3px solid rgba(61,90,254,.28);outline-offset:-3px}
+.faq-q .mark{color:var(--brand);font-size:1.2rem;transition:transform .22s;flex-shrink:0}
+.faq-item.open .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+
+/* Comments */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);max-width:880px}
+.comment-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .85rem;font:inherit;
+  min-height:88px;resize:vertical;background:#fbfcff;color:var(--ink);
+}
+.comment-box textarea:focus{outline:3px solid rgba(61,90,254,.22);border-color:var(--brand)}
+.comment-row{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:.7rem;flex-wrap:wrap}
+.comment-item{border-top:1px solid var(--line);padding-top:.85rem;margin-top:.85rem;font-size:.92rem}
+.comment-item b{color:var(--brand-deep)}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.gallery img{aspect-ratio:3/2;object-fit:cover;transition:transform .35s}
+.gallery figure:hover img{transform:scale(1.045)}
+.gallery figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .8rem}
+
+/* Subscribe band */
+.band{
+  background:linear-gradient(135deg,#1c2333,#2e3a5c 70%,#26494a);
+  color:#e9eefb;border-radius:18px;padding:2.4rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.band h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.7rem)}
+.band p{color:#bcc7dd;margin-bottom:0}
+.subscribe-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe-form input{
+  flex:1 1 200px;min-width:0;border-radius:10px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.08);color:#fff;padding:.7rem .85rem;font-size:.92rem;
+}
+.subscribe-form input::placeholder{color:#a7b2ca}
+.subscribe-form input:focus{outline:3px solid rgba(143,166,255,.5);border-color:#8fa6ff}
+.form-note{font-size:.8rem;color:#9fb0cc;margin-top:.55rem;width:100%}
+
+/* Footer */
+.site-footer{background:#161c2a;color:#93a0b8;padding:2.8rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer a{color:#93a0b8;font-size:.9rem;display:block;padding:.2rem 0}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem;margin-bottom:.6rem}
+.footer-bottom{border-top:1px solid #26304a;margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:99px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);z-index:200;transition:all .28s;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,23,36,.6);display:none;align-items:center;justify-content:center;
+  z-index:150;padding:1rem;backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);
+  position:relative;
+}
+.modal h3{margin-top:0;font-size:1.1rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.75rem;background:none;border:0;font-size:1.35rem;line-height:1;
+  color:var(--muted);cursor:pointer;padding:.2rem .45rem;border-radius:8px;
+}
+.modal-close:hover{background:var(--bg);color:var(--ink)}
+.modal-close:focus-visible{outline:3px solid rgba(61,90,254,.3)}
+.modal label{display:block;font-size:.86rem;color:var(--ink-soft);margin:.7rem 0 .3rem}
+.modal select,.modal input{width:100%;border:1px solid var(--line);border-radius:9px;padding:.55rem .7rem;font:inherit;font-size:.9rem;background:#fbfcff}
+.modal select:focus,.modal input:focus{outline:3px solid rgba(61,90,254,.22);border-color:var(--brand)}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(61,90,254,.4);opacity:0;pointer-events:none;transition:all .25s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+#toTop:focus-visible{outline:3px solid #8fa6ff;outline-offset:2px}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .about-grid{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr;padding:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-links{
+    display:none;position:absolute;top:66px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;padding:.6rem .9rem 1rem;gap:.2rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .5rem}
+  .menu-toggle{display:inline-block}
+  section{padding:2.6rem 0}
+  .hero{padding:2.8rem 0 2.6rem}
+  .hero-stats{gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  #toTop{right:14px;bottom:16px}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%;justify-content:center}
+  .filter-bar{padding:.7rem}
+  .card-body{padding:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="新兽人类2 首页">
+      <span class="dot" aria-hidden="true"></span>新兽人类2
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">作品概览</a>
+      <a href="#roles">角色档案</a>
+      <a href="#world">世界观</a>
+      <a href="#timeline">动态资讯</a>
+      <a href="#gallery">影像图集</a>
+      <a href="#faq">常见问答</a>
+      <a href="#talk">观众讨论</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">角色叙事 · 世界观解析 · 影像档案</span>
+        <h1 id="heroTitle">走进<span>新兽人类2</span>的叙事宇宙</h1>
+        <p>新兽人类2 延续了首部作品对“异类身份”与“共存边界”的追问，以更完整的角色群像、更细密的世界观设定，讲述一群在人群边缘醒来的生命如何寻找自己的位置。这里收录角色档案、剧情线索与创作解读，帮助观众在观看之外读懂作品的表达。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#roles">查看角色档案</a>
+          <a class="btn btn-ghost" href="#world">阅读世界观解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><span>核心角色档案</span></div>
+          <div><b>6</b><span>世界观章节</span></div>
+          <div><b>38</b><span>剧情节點解析</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="新兽人类2 城市夜景中的叙事氛围画面" loading="eager" width="900" height="675">
+        <span class="hero-badge">新兽人类2 · 角色与世界观档案</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">作品概览</span>
+        <h2 id="introTitle">新兽人类2 是一部怎样的续作</h2>
+        <p>从人物动机到视觉语言，新兽人类2 在保留原有气质的同时，把镜头推向了更复杂的关系网络。</p>
+      </div>
+      <div class="about-grid">
+        <div class="reveal">
+          <p>新兽人类2 的故事从一场发生在旧城区的异常事件展开。与首部作品相比，新兽人类2 不再把焦点放在单一主角的觉醒上，而是把视角分散到多个“新兽人”个体身上：他们有的隐于市井，有的被组织收留，有的仍在寻找同类。作品用群像的方式讨论一个并不轻松的话题——当一个人与周围世界格格不入时，他能否被理解，又该如何自处。</p>
+          <p>在叙事结构上，新兽人类2 采用双线并进的方式：一条线追踪城市中不断出现的神秘痕迹，另一条线深入角色的日常与记忆。两条线在中段交汇，把此前看似独立的线索串联起来。正是这种布局，让新兽人类2 的每一次回看都有新的发现，也让角色档案本身具备独立的阅读价值。</p>
+          <p>视觉层面，新兽人类2 以冷调城市为底色，用高饱和的局部色彩标记“异类”的出现，形成稳定而清晰的视觉语法。配乐以低频与环境音为主，避免过度渲染，让情绪更多来自画面本身的留白。</p>
+        </div>
+        <aside class="about-panel reveal" aria-label="作品基础信息">
+          <h3>基础信息速览</h3>
+          <ul class="about-facts">
+            <li><b>作品定位</b><span>都市异类题材 · 群像叙事</span></li>
+            <li><b>叙事核心</b><span>身份认同与共存边界</span></li>
+            <li><b>视觉基调</b><span>冷调城市 + 高饱和标记色</span></li>
+            <li><b>主角群像</b><span>多视角并行推进</span></li>
+            <li><b>阅读重点</b><span>角色动机 · 线索回收 · 世界规则</span></li>
+            <li><b>内容更新</b><span>角色档案与解析持续补充</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roles -->
+  <section id="roles" aria-labelledby="rolesTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">角色档案</span>
+        <h2 id="rolesTitle">新兽人类2 主要角色与关系图谱</h2>
+        <p>按身份线索筛选角色档案，每个条目都对应新兽人类2 中的关键转折。搜索框支持实时过滤。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <input type="search" id="roleSearch" placeholder="搜索角色名、身份或关键词…" aria-label="搜索角色档案">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="core">核心成员</button>
+        <button class="chip" data-filter="drift">游离者</button>
+        <button class="chip" data-filter="organ">组织线</button>
+        <button class="chip" data-filter="civil">市井线</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的角色档案，试试更换关键词。</p>
+
+      <div class="grid-cards" id="roleGrid">
+        <article class="card" data-cat="core" data-key="岚 核心 追踪者 观察">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=640&q=70" alt="新兽人类2 核心成员岚的人物氛围参考图" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">核心成员</span>
+            <h3>岚 · 追踪者</h3>
+            <p>新兽人类2 中最先登场的新兽人之一，擅长通过残留意念还原现场。她的行动逻辑始终围绕“找到同类”展开。</p>
+            <div class="card-actions">
+              <button class="btn-sm like-btn" data-count="128">赞 128</button>
+              <button class="btn-sm fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="core" data-key="遥 核心 记录者 档案">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=640&q=70" alt="新兽人类2 记录者遥的角色氛围参考图" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">核心成员</span>
+            <h3>遥 · 记录者</h3>
+            <p>以笔记整理新兽人活动轨迹的角色，是新兽人类2 中信息量最大的人物。她的记录本身构成了解读剧情的重要线索。</p>
+            <div class="card-actions">
+              <button class="btn-sm like-btn" data-count="96">赞 96</button>
+              <button class="btn-sm fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="organ" data-key="灰鸦 组织 协调 谈判">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=640&q=70" alt="新兽人类2 组织线协调者灰鸦的角色氛围参考图" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">组织线</span>
+            <h3>灰鸦 · 协调者</h3>
+            <p>游走于人类机构与新兽人之间的中间人。新兽人类2 中多次冲突的降温，都与他谨慎的谈判风格有关。</p>
+            <div class="card-actions">
+              <button class="btn-sm like-btn" data-count="74">赞 74</button>
+              <button class="btn-sm fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drift" data-key="砂 游离者 独行 记忆">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=640&q=70" alt="新兽人类2 游离者砂的角色氛围参考图" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">游离者</span>
+            <h3>砂 · 独行者</h3>
+            <p>拒绝加入任何一方的角色，记忆存在明显缺口。新兽人类2 中关于他的段落总是留有未解释的空白。</p>
+            <div class="card-actions">
+              <button class="btn-sm like-btn" data-count="61">赞 61</button>
+              <button class="btn-sm fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="civil" data-key="阿禾 市井 店主 日常">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=640&q=70" alt="新兽人类2 市井线店主阿禾的角色氛围参考图" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">市井线</span>
+            <h3>阿禾 · 深夜店主</h3>
+            <p>经营一间凌晨仍亮灯的小店，是新兽人类2 中少见的安稳坐标。她用日常细节承接了角色的疲惫与停顿。</p>
+            <div class="card-actions">
+              <button class="btn-sm like-btn" data-count="88">赞 88</button>
+              <button class="btn-sm fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="organ" data-key="白露 组织 研究者 规则">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=640&q=70" alt="新兽人类2 组织线研究者白露的角色氛围参考图" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">组织线</span>
+            <h3>白露 · 研究者</h3>
+            <p>主张以规则约束异变的研究者，观点与主角群多次碰撞。新兽人类2 借她之口提出了不少尖锐问题。</p>
+            <div class="card-actions">
+              <button class="btn-sm like-btn" data-count="103">赞 103</button>
+              <button class="btn-sm fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- World -->
+  <section id="world" aria-labelledby="worldTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">世界观解析</span>
+        <h2 id="worldTitle">新兽人类2 的三条世界规则</h2>
+        <p>理解新兽人类2 的关键，在于弄清楚它给“异类”设定的边界在哪里。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card reveal">
+          <div class="card-body">
+            <span class="tag">规则一</span>
+            <h3>痕迹会留下温度</h3>
+            <p>新兽人类2 中，每一次异变都会在环境里留下可被感知的痕迹。这一设定让“追查”成为可能，也让角色无法彻底隐藏自己。痕跡的强弱与情绪强度相关，成为剧情推进的隐性计时器。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-body">
+            <span class="tag">规则二</span>
+            <h3>记忆不可完整移植</h3>
+            <p>作品反复强调记忆的残缺性：新兽人类2 里没有谁拥有完整过去。角色对自身来历的误判，往往构成剧情的意外转折。这条规则同时解释了为何群像叙事必须并行——每个人的记忆都只是一块拼图。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-body">
+            <span class="tag">规则三</span>
+            <h3>共存需要代价</h3>
+            <p>新兽人类2 并不提供轻松的答案。人与新兽人的共存建立在持续的协商与让步之上，每一次和解都伴随损失。这条规则让作品的讨论从“谁是敌人”转向“愿意付出什么”，也让结局保有开放的余味。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" aria-labelledby="timelineTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">动态资讯</span>
+        <h2 id="timelineTitle">新兽人类2 内容更新与话题脉络</h2>
+        <p>按时间整理与 新兽人类2 相关的公开动态、角色档案补充与解析更新。</p>
+      </div>
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <span class="date">2026 · 12 · 03</span>
+          <h3>角色档案补充完成</h3>
+          <p>新兽人类2 角色档案页完成第二轮校订，新增灰鸦与白露的关系注释，并调整了岚的行动时间线。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="date">2026 · 11 · 18</span>
+          <h3>世界观解析专栏上线</h3>
+          <p>围绕新兽人类2 的三条世界规则整理成独立章节，补充了“痕迹温度”在关键场景中的具体表现。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="date">2026 · 10 · 29</span>
+          <h3>影像图集开放浏览</h3>
+          <p>新兽人类2 影像图集新增城市夜景与角色氛围参考两组画面，并标注了对应的叙事段落。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="date">2026 · 10 · 06</span>
+          <h3>观众讨论专题开启</h3>
+          <p>收集观众关于新兽人类2 结局的理解与角色偏好，整理为公开讨论页，持续收录新的观点。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">影像图集</span>
+        <h2 id="galleryTitle">新兽人类2 的氛围画面与场景参考</h2>
+        <p>以下画面用于呈现 新兽人类2 的城市气质与情绪走向，与角色档案和世界观章节相互对应。</p>
+      </div>
+      <div class="gallery reveal">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=600&q=70" alt="新兽人类2 旧城区夜景的城市氛围参考" loading="lazy" width="600" height="400">
+          <figcaption>旧城区夜景 · 线索浮现的舞台</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=600&q=70" alt="新兽人类2 雨后街道的冷调氛围参考" loading="lazy" width="600" height="400">
+          <figcaption>雨后街道 · 冷调叙事的底色</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=70" alt="新兽人类2 组织线研究场景的视觉参考" loading="lazy" width="600" height="400">
+          <figcaption>研究场景 · 规则与代价的讨论场</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=600&q=70" alt="新兽人类2 角色情绪转折的花卉意象参考" loading="lazy" width="600" height="400">
+          <figcaption>花卉意象 · 短暂停顿与和解</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band / Subscribe -->
+  <section aria-labelledby="bandTitle" style="padding-top:0">
+    <div class="container">
+      <div class="band reveal">
+        <div>
+          <h2 id="bandTitle">订阅 新兽人类2 档案更新</h2>
+          <p>角色档案、世界观解析与影像图集更新时，我们会通过邮件提示你。仅用于内容通知，不做其他用途。</p>
+        </div>
+        <form class="subscribe-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="订阅邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+          <span class="form-note" id="formNote">我们尊重你的收件箱，可随时退订。</span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于 新兽人类2 的常见问题</h2>
+        <p>整理观众最常提出的问题，帮助快速进入 新兽人类2 的内容体系。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新兽人类2 与首部作品的关系是什么？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>新兽人类2 延续了首部作品的世界规则，但把叙事重心从个体觉醒转向群体关系。可以把它理解为同一世界观下的横向扩展，未观看首部也能进入，但熟悉前作会更容易捕捉细节呼应。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">角色档案中的信息是剧情原文吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>角色档案是对 新兽人类2 人物设定与剧情表现的整理与解读，包含便于检索的归纳性描述。它帮助读者快速定位人物动机，同时保留剧情原貌。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么世界观只有三条规则？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>新兽人类2 的规则体系并不庞杂，三条规则分别对应追查、记忆与共存三个核心议题。它们是理解剧情走向的最小集合，其余设定都是这三条规则的延伸。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与观众讨论？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在页面下方的观众讨论区可以直接留下观点。我们鼓励围绕 新兽人类2 的角色动机与情节设计展开讨论，避免剧透式的一句话结论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面内容会持续更新吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。新兽人类2 的角色档案、解析与图集会随内容整理进度补充，更新记录可在动态资讯章节查看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Talk -->
+  <section id="talk" aria-labelledby="talkTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">观众讨论</span>
+        <h2 id="talkTitle">说说你眼中的 新兽人类2</h2>
+        <p>留下你对角色或情节的看法。评论仅保存在当前页面，刷新后恢复初始状态。</p>
+      </div>
+      <div class="comment-box reveal">
+        <form id="commentForm">
+          <textarea id="commentText" placeholder="例如：新兽人类2 里灰鸦的谈判段落让我重新理解了“共存”的含义……" aria-label="发表评论" required></textarea>
+          <div class="comment-row">
+            <button class="btn btn-primary" type="submit">发表评论</button>
+            <span style="font-size:.82rem;color:var(--muted)">文明讨论 · 尊重不同理解</span>
+          </div>
+        </form>
+        <div id="commentList">
+          <div class="comment-item"><b>林间风</b><br>新兽人类2 最打动我的是阿禾的小店，那种凌晨还亮着灯的安全感，比很多大场面更有力量。</div>
+          <div class="comment-item"><b>午后光</b><br>遥的记录者设定很妙，新兽人类2 借她的笔记把碎片信息串起来，看第二遍才发现前面埋了好多线。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>新兽人类2 内容档案</h3>
+      <p>一个专注于 新兽人类2 角色、世界观与影像氛围的独立内容页，持续整理可读、可查的深度资料。</p>
+      <p>最后整理时间：2026 年 12 月 3 日</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <a href="#intro">作品概览</a>
+      <a href="#roles">角色档案</a>
+      <a href="#world">世界观解析</a>
+      <a href="#timeline">动态资讯</a>
+      <a href="#gallery">影像图集</a>
+    </div>
+    <div>
+      <h3>快速入口</h3>
+      <a href="#faq">常见问答</a>
+      <a href="#talk">观众讨论</a>
+      <a href="#top">回到顶部</a>
+      <button class="btn-sm" id="copyLink" style="margin-top:.5rem">复制本页链接</button>
+      <button class="btn-sm" id="reportBtn" style="margin-top:.5rem">问题反馈</button>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 新兽人类2 内容档案 · 本站为作品主题内容展示页</span>
+    <span>关键词：新兽人类2 · 角色档案 · 剧情解析</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <button class="modal-close" id="reportClose" aria-label="关闭反馈窗口">×</button>
+    <h3 id="reportTitle">问题反馈</h3>
+    <p style="font-size:.88rem;color:var(--muted);margin-bottom:.4rem">告诉我们 新兽人类2 页面中需要改进的地方。</p>
+    <form id="reportForm">
+      <label for="reportType">反馈类型</label>
+      <select id="reportType">
+        <option>内容描述有误</option>
+        <option>角色档案信息需补充</option>
+        <option>页面显示异常</option>
+        <option>其他建议</option>
+      </select>
+      <label for="reportText">补充说明</label>
+      <input id="reportText" type="text" placeholder="简要描述你的反馈" maxlength="80">
+      <div style="margin-top:1rem;display:flex;gap:.6rem;justify-content:flex-end">
+        <button type="button" class="btn-sm" id="reportCancel">取消</button>
+        <button type="submit" class="btn btn-primary" style="padding:.5rem 1rem;font-size:.9rem">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  if(menuToggle && navLinks){
+    menuToggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuToggle.textContent = open ? '收起' : '菜单';
+    });
+    navLinks.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        navLinks.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.textContent = '菜单';
+      }
+    });
+  }
+
+  /* ---------- Role filter ---------- */
+  var roleSearch = document.getElementById('roleSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#roleGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (roleSearch ? roleSearch.value : '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var qOk = !q || key.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyTip) emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(roleSearch){
+    roleSearch.addEventListener('input', applyFilter);
+  }
+  applyFilter();
+
+  /* ---------- Like ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var liked = false;
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '已赞 ' : '赞 ') + n;
+      btn.classList.toggle('active', liked);
+      if(liked) showToast('已点赞，感谢你的认可');
+    });
+  });
+
+  /* ---------- Favorite ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.classList.toggle('active-fav', saved);
+      showToast(saved ? '已收藏该角色档案' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          var oq = other.querySelector('.faq-q');
+          if(oq) oq.setAttribute('aria-expanded','false');
+        }
+      });
+      item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', !isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- Comments ---------- */
+  var commentForm = document.getElementById('commentForm');
+  var commentText = document.getElementById('commentText');
+  var commentList = document.getElementById('commentList');
+  if(commentForm){
+    commentForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var val = (commentText.value || '').trim();
+      if(!val){ showToast('请先输入评论内容'); commentText.focus(); return; }
+      if(val.length > 200) val = val.slice(0,200);
+      var item = document.createElement('div');
+      item.className = 'comment-item';
+      var b = document.createElement('b');
+      b.textContent = '访客';
+      item.appendChild(b);
+      item.appendChild(document.createElement('br'));
+      item.appendChild(document.createTextNode(val));
+      commentList.insertBefore(item, commentList.firstChild);
+      commentText.value = '';
+      showToast('评论已发布（仅当前页面有效）');
+    });
+  }
+
+  /* ---------- Subscribe ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formNote = document.getElementById('formNote');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = (subEmail.value || '').trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+      if(!ok){
+        formNote.textContent = '请输入有效的邮箱地址后再订阅。';
+        formNote.style.color = '#ffb4a2';
+        subEmail.focus();
+        return;
+      }
+      formNote.textContent = '订阅成功，更新时会优先通知你。';
+      formNote.style.color = '#8fe6d8';
+      showToast('订阅成功，感谢关注 新兽人类2');
+      subForm.reset();
+    });
+  }
+
+  /* ---------- Copy link ---------- */
+  var copyLink = document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('本页链接已复制'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          done();
+        }catch(err){
+          showToast('复制失败，请手动复制地址栏链接');
+        }
+      }
+    });
+  }
+
+  /* ---------- Report modal ---------- */
+  var reportModal = document.getElementById('reportModal');
+  var reportBtn = document.getElementById('reportBtn');
+  var reportClose = document.getElementById('reportClose');
+  var reportCancel = document.getElementById('reportCancel');
+  var reportForm = document.getElementById('reportForm');
+
+  function openModal(){
+    reportModal.classList.add('show');
+    reportModal.setAttribute('aria-hidden','false');
+    var first = document.getElementById('reportType');
+    if(first) setTimeout(function(){ first.focus(); }, 40);
+  }
+  function closeModal(){
+    reportModal.classList.remove('show');
+    reportModal.setAttribute('aria-hidden','true');
+    if(reportBtn) reportBtn.focus();
+  }
+  if(reportBtn) reportBtn.addEventListener('click', openModal);
+  if(reportClose) reportClose.addEventListener('click', closeModal);
+  if(reportCancel) reportCancel.addEventListener('click', closeModal);
+  if(reportModal){
+    reportModal.addEventListener('click', function(e){
+      if(e.target === reportModal) closeModal();
+    });
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape' && reportModal.classList.contains('show')) closeModal();
+    });
+  }
+  if(reportForm){
+    reportForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal();
+      showToast('反馈已提交，感谢你的建议');
+      reportForm.reset();
+    });
+  }
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 460) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  onScroll();
+
+  /* ---------- Reveal on scroll ---------- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- Social share hint ---------- */
+  document.querySelectorAll('.card-body h3').forEach(function(h){
+    h.style.cursor = 'default';
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"新兽人类2 内容档案",
+      "url":"https://example.com/xinshourneilei2",
+      "description":"新兽人类2 的角色档案、世界观解析与影像图集内容站。",
+      "inLanguage":"zh-CN",
+      "dateModified":"2026-12-03"
+    },
+    {
+      "@type":"Brand",
+      "name":"新兽人类2",
+      "description":"都市异类题材群像作品，关注身份认同与共存边界。",
+      "slogan":"在人群边缘寻找自己的位置"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"新兽人类2 与首部作品的关系是什么？",
+          "acceptedAnswer":{"@type":"Answer","text":"延续同一世界观，叙事重心从个体觉醒转向群体关系。"}
+        },
+        {
+          "@type":"Question",
+          "name":"角色档案中的信息是剧情原文吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"角色档案是对人物设定与剧情表现的整理与解读，便于快速定位人物动机。"}
+        },
+        {
+          "@type":"Question",
+          "name":"为什么世界观只有三条规则？",
+          "acceptedAnswer":{"@type":"Answer","text":"三条规则分别对应追查、记忆与共存三个核心议题，是理解剧情走向的最小集合。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
